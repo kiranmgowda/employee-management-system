@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <div class="header">
+        <h1>Employee Management System</h1>
+        <div class="user-info">
+            <span id="welcome-msg"></span>
+            <button id="logout-btn" class="logout-btn">Logout</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Search and Controls -->
+        <div class="controls">
+            <input type="text" id="search-box" placeholder="Search employees..." class="search-input">
+            <button id="add-new-btn" class="btn btn-primary">Add New Employee</button>
+        </div>
+
+        <!-- Employee Form (Hidden by default) -->
+        <div id="employee-form" class="form-container" style="display: none;">
+            <h3 id="form-title">Add New Employee</h3>
+            <form id="emp-form">
+                <input type="hidden" id="emp-id"/>
+                <div class="form-row">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-row">
+                    <input type="text" id="position" placeholder="Position" required>
+                    <input type="text" id="department" placeholder="Department">
+                </div>
+                <div class="form-row">
+                    <input type="number" id="salary" placeholder="Salary" min="0">
+                    <input type="date" id="joiningDate" placeholder="Joining Date">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="btn btn-success">Add Employee</button>
+                    <button type="button" id="cancel-btn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Employee Table -->
+        <div class="table-container">
+            <table id="emp-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Position</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="pagination"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

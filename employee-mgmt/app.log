@@ -1,0 +1,192 @@
+2025-10-05 13:13:52,723 INFO: Created index on employees.email (unique)
+2025-10-05 13:13:53,048 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 13:13:53,048 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 13:13:53,050 INFO:  * Restarting with stat
+2025-10-05 13:13:53,664 INFO: Created index on employees.email (unique)
+2025-10-05 13:13:53,990 WARNING:  * Debugger is active!
+2025-10-05 13:13:53,996 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 13:14:19,263 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:19] "GET / HTTP/1.1" 200 -
+2025-10-05 13:14:19,388 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:19] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-05 13:14:19,678 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-05 13:14:20,627 INFO: Login attempt for user: hr
+2025-10-05 13:14:20,772 INFO: User 'hr' logged in successfully.
+2025-10-05 13:14:20,773 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:20] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 13:14:20,838 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:20] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 13:14:20,922 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 13:14:20,941 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:20] "GET /static/script.js HTTP/1.1" 200 -
+2025-10-05 13:14:21,114 INFO: 127.0.0.1 - - [05/Oct/2025 13:14:21] "GET /api/employees?page=1&per_page=10&search= HTTP/1.1" 200 -
+2025-10-05 13:20:17,789 INFO:  * Detected change in 'C:\\Users\\91733\\Desktop\\employee-mgmt\\app.py', reloading
+2025-10-05 13:20:18,350 INFO:  * Restarting with stat
+2025-10-05 13:20:19,508 INFO: Created index on employees.email (unique)
+2025-10-05 13:20:19,914 WARNING:  * Debugger is active!
+2025-10-05 13:20:19,923 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 13:20:22,720 INFO:  * Detected change in 'C:\\Users\\91733\\Desktop\\employee-mgmt\\app.py', reloading
+2025-10-05 13:20:23,189 INFO:  * Restarting with stat
+2025-10-05 13:20:24,388 INFO: Created index on employees.email (unique)
+2025-10-05 13:20:24,749 WARNING:  * Debugger is active!
+2025-10-05 13:20:24,755 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 13:22:59,195 INFO:  * Detected change in 'C:\\Users\\91733\\Desktop\\employee-mgmt\\app.py', reloading
+2025-10-05 13:22:59,668 INFO:  * Restarting with stat
+2025-10-05 13:23:00,854 INFO: Created index on employees.email (unique)
+2025-10-05 13:23:01,156 WARNING:  * Debugger is active!
+2025-10-05 13:23:01,160 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 13:23:22,865 INFO: Created index on employees.email (unique)
+2025-10-05 13:23:23,177 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 13:23:23,177 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 13:23:23,180 INFO:  * Restarting with stat
+2025-10-05 13:23:23,974 INFO: Created index on employees.email (unique)
+2025-10-05 13:23:24,532 WARNING:  * Debugger is active!
+2025-10-05 13:23:24,535 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 13:23:28,801 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:28] "GET / HTTP/1.1" 200 -
+2025-10-05 13:23:28,969 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 13:23:30,212 INFO: Login attempt for user: hr
+2025-10-05 13:23:30,357 INFO: User 'hr' logged in successfully.
+2025-10-05 13:23:30,358 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:30] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 13:23:30,386 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:30] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 13:23:30,439 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 13:23:30,446 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:30] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 13:23:30,457 INFO: User 'hr' accessed employee list.
+2025-10-05 13:23:30,481 INFO: 127.0.0.1 - - [05/Oct/2025 13:23:30] "GET /api/employees?page=1&per_page=10&search= HTTP/1.1" 200 -
+2025-10-05 14:29:04,132 INFO: Created index on employees.email (unique)
+2025-10-05 14:47:00,041 INFO: Created index on employees.email (unique)
+2025-10-05 14:51:44,821 INFO: Created index on employees.email (unique)
+2025-10-05 14:56:26,515 INFO: Created index on employees.email (unique)
+2025-10-05 14:56:26,842 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 14:56:26,842 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 14:56:26,845 INFO:  * Restarting with stat
+2025-10-05 14:56:27,376 INFO: Created index on employees.email (unique)
+2025-10-05 14:56:27,634 WARNING:  * Debugger is active!
+2025-10-05 14:56:27,638 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 14:56:41,782 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:41] "GET / HTTP/1.1" 200 -
+2025-10-05 14:56:41,876 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 14:56:43,304 INFO: Login attempt for user: hr
+2025-10-05 14:56:43,423 INFO: User 'hr' logged in successfully.
+2025-10-05 14:56:43,424 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:43] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 14:56:43,442 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:43] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 14:56:43,484 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 14:56:43,486 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:43] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 14:56:43,493 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:43] "[33mGET /api/employees?page=1&per_page=10&search= HTTP/1.1[0m" 404 -
+2025-10-05 14:56:50,993 INFO: Login attempt for user: hr
+2025-10-05 14:56:51,136 INFO: User 'hr' logged in successfully.
+2025-10-05 14:56:51,136 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:51] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 14:56:51,151 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:51] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 14:56:51,191 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 14:56:51,194 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:51] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 14:56:51,207 INFO: 127.0.0.1 - - [05/Oct/2025 14:56:51] "[33mGET /api/employees?page=1&per_page=10&search= HTTP/1.1[0m" 404 -
+2025-10-05 14:58:19,805 INFO: Created index on employees.email (unique)
+2025-10-05 14:58:20,098 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 14:58:20,098 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 14:58:20,100 INFO:  * Restarting with stat
+2025-10-05 14:58:20,678 INFO: Created index on employees.email (unique)
+2025-10-05 14:58:20,935 WARNING:  * Debugger is active!
+2025-10-05 14:58:20,939 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 14:58:49,486 INFO: Created index on employees.email (unique)
+2025-10-05 14:58:49,768 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 14:58:49,768 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 14:58:49,770 INFO:  * Restarting with stat
+2025-10-05 14:58:50,327 INFO: Created index on employees.email (unique)
+2025-10-05 14:58:50,686 WARNING:  * Debugger is active!
+2025-10-05 14:58:50,693 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 14:58:56,920 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:56] "GET / HTTP/1.1" 200 -
+2025-10-05 14:58:57,144 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 14:58:58,448 INFO: Login attempt for user: hr
+2025-10-05 14:58:58,559 INFO: User 'hr' logged in successfully.
+2025-10-05 14:58:58,560 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:58] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 14:58:58,576 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:58] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 14:58:58,617 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 14:58:58,617 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:58] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 14:58:58,667 INFO: 127.0.0.1 - - [05/Oct/2025 14:58:58] "[33mGET /api/employees?page=1&per_page=10&search= HTTP/1.1[0m" 404 -
+2025-10-05 14:59:30,508 INFO: 127.0.0.1 - - [05/Oct/2025 14:59:30] "[33mPOST /api/employees HTTP/1.1[0m" 404 -
+2025-10-05 14:59:33,432 INFO: 127.0.0.1 - - [05/Oct/2025 14:59:33] "[33mPOST /api/logout HTTP/1.1[0m" 404 -
+2025-10-05 14:59:33,448 INFO: 127.0.0.1 - - [05/Oct/2025 14:59:33] "GET /login HTTP/1.1" 200 -
+2025-10-05 14:59:33,497 INFO: 127.0.0.1 - - [05/Oct/2025 14:59:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:18:30,568 INFO: Created index on employees.email (unique)
+2025-10-05 15:18:30,913 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 15:18:30,914 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 15:18:30,918 INFO:  * Restarting with stat
+2025-10-05 15:18:31,722 INFO: Created index on employees.email (unique)
+2025-10-05 15:18:32,057 WARNING:  * Debugger is active!
+2025-10-05 15:18:32,061 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 15:18:39,932 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:39] "GET / HTTP/1.1" 200 -
+2025-10-05 15:18:40,058 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:18:41,638 INFO: Login attempt for user: hr
+2025-10-05 15:18:41,783 INFO: User 'hr' logged in successfully.
+2025-10-05 15:18:41,784 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:41] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 15:18:41,810 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:41] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 15:18:41,866 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:18:41,867 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:41] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 15:18:41,931 INFO: 127.0.0.1 - - [05/Oct/2025 15:18:41] "[33mGET /api/employees?page=1&per_page=10&search= HTTP/1.1[0m" 404 -
+2025-10-05 15:25:09,074 INFO:  * Detected change in 'C:\\Users\\91733\\Desktop\\employee-mgmt\\utils\\validator.py', reloading
+2025-10-05 15:25:09,608 INFO:  * Restarting with stat
+2025-10-05 15:25:10,953 INFO: Created index on employees.email (unique)
+2025-10-05 15:25:11,267 WARNING:  * Debugger is active!
+2025-10-05 15:25:11,271 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 15:25:17,726 INFO:  * Detected change in 'C:\\Users\\91733\\Desktop\\employee-mgmt\\routes\\employee_routes.py', reloading
+2025-10-05 15:25:18,233 INFO:  * Restarting with stat
+2025-10-05 15:25:19,207 INFO: Created index on employees.email (unique)
+2025-10-05 15:26:35,312 INFO: Created index on employees.email (unique)
+2025-10-05 15:27:16,463 INFO: Created index on employees.email (unique)
+2025-10-05 15:28:58,129 INFO: Created index on employees.email (unique)
+2025-10-05 15:28:58,464 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 15:28:58,464 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 15:28:58,466 INFO:  * Restarting with stat
+2025-10-05 15:28:59,263 INFO: Created index on employees.email (unique)
+2025-10-05 15:28:59,636 WARNING:  * Debugger is active!
+2025-10-05 15:28:59,642 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 15:29:04,161 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:04] "GET / HTTP/1.1" 200 -
+2025-10-05 15:29:04,351 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:29:05,665 INFO: Login attempt for user: hr
+2025-10-05 15:29:05,807 INFO: User 'hr' logged in successfully.
+2025-10-05 15:29:05,808 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:05] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 15:29:05,842 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:05] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 15:29:05,890 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:29:05,897 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:05] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 15:29:05,906 INFO: User 'hr' accessed employee list.
+2025-10-05 15:29:06,011 INFO: 127.0.0.1 - - [05/Oct/2025 15:29:06] "GET /api/employees?page=1&per_page=10&search= HTTP/1.1" 200 -
+2025-10-05 15:30:16,481 INFO: Created index on employees.email (unique)
+2025-10-05 15:30:16,955 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 15:30:16,956 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 15:30:16,957 INFO:  * Restarting with stat
+2025-10-05 15:30:17,715 INFO: Created index on employees.email (unique)
+2025-10-05 15:30:18,121 WARNING:  * Debugger is active!
+2025-10-05 15:30:18,124 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 15:30:21,117 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:21] "GET / HTTP/1.1" 200 -
+2025-10-05 15:30:21,267 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:30:22,363 INFO: Login attempt for user: hr
+2025-10-05 15:30:22,534 INFO: User 'hr' logged in successfully.
+2025-10-05 15:30:22,534 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:22] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 15:30:22,555 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:22] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 15:30:22,602 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:30:22,607 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:22] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-05 15:30:22,675 INFO: User 'hr' accessed employee list.
+2025-10-05 15:30:22,680 INFO: 127.0.0.1 - - [05/Oct/2025 15:30:22] "GET /api/employees?page=1&per_page=10&search= HTTP/1.1" 200 -
+2025-10-05 15:39:48,459 INFO: Created index on employees.email (unique)
+2025-10-05 15:39:48,787 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-05 15:39:48,788 INFO: [33mPress CTRL+C to quit[0m
+2025-10-05 15:39:48,790 INFO:  * Restarting with stat
+2025-10-05 15:39:49,384 INFO: Created index on employees.email (unique)
+2025-10-05 15:39:49,776 WARNING:  * Debugger is active!
+2025-10-05 15:39:49,786 INFO:  * Debugger PIN: 335-910-643
+2025-10-05 15:40:00,760 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:00] "GET / HTTP/1.1" 200 -
+2025-10-05 15:40:00,909 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:00] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-05 15:40:24,592 INFO: Login attempt for user: hr
+2025-10-05 15:40:24,912 INFO: User 'hr' logged in successfully.
+2025-10-05 15:40:24,913 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:24] "POST /api/login HTTP/1.1" 200 -
+2025-10-05 15:40:24,949 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:24] "GET /dashboard HTTP/1.1" 200 -
+2025-10-05 15:40:25,002 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-05 15:40:25,009 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:25] "GET /static/script.js HTTP/1.1" 200 -
+2025-10-05 15:40:25,100 INFO: User 'hr' accessed employee list.
+2025-10-05 15:40:25,153 INFO: 127.0.0.1 - - [05/Oct/2025 15:40:25] "GET /api/employees?page=1&per_page=10&search= HTTP/1.1" 200 -
+2025-10-05 15:41:06,192 INFO: User 'hr' logged out.
+2025-10-05 15:41:06,193 INFO: 127.0.0.1 - - [05/Oct/2025 15:41:06] "POST /api/logout HTTP/1.1" 200 -
+2025-10-05 15:41:06,212 INFO: 127.0.0.1 - - [05/Oct/2025 15:41:06] "GET /login HTTP/1.1" 200 -
+2025-10-05 15:41:06,261 INFO: 127.0.0.1 - - [05/Oct/2025 15:41:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

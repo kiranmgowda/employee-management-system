@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login - Employee Management</title>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" href="/static/style.css">
+    
+</head>
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <div id="error-msg" class="error-msg"></div>
+        <form id="login-form" autocomplete="off">
+            <input type="text" id="username" name="username" placeholder="Username" required autofocus>
+            <input type="password" id="password" name="password" placeholder="Password" required>
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+
+    <script>
+    document.getElementById('login-form').onsubmit = function(e) {
+        e.preventDefault();
+        const username = document.getElementById("username").value;
+        const password = document.getElementById("password").value;
+        fetch('/api/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ username, password })
+        })
+        .then(async res => {
+            if (res.ok) {
+                const data = await res.json();
+                // Save JWT token for later API requests (optional)
+                localStorage.setItem("token", data.access_token);
+                // Redirect to dashboard or reload main app page
+                window.location.href = "/dashboard"; // Or "/"
+            } else {
+                const err = await res.json();
+                document.getElementById("error-msg").innerText = err.error || "Login failed!";
+            }
+        })
+        .catch(() => {
+            document.getElementById("error-msg").innerText = "Server error!";
+        });
+    };
+    </script>
+</body>
+</html>
